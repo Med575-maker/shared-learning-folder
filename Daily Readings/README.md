@@ -14,6 +14,10 @@ Small, practical lessons to build engineering knowledge every day.
 
 Articles are stored by year and month.
 
+### December 2026
+
+- [Day 002 — Spring Dependency Injection & Bean Lifecycle](2026/12/Day%20002%20-%20Spring%20Dependency%20Injection%20and%20Bean%20Lifecycle.md)
+
 - [December 2026](2026/12/)
 
 ## Learning approach
